@@ -1,0 +1,25 @@
+# Python 3.14 환경. 일부 패키지는 최신 버전에만 3.14용 wheel 이 있으므로
+# 하한(>=)만 지정해 미리 빌드된 wheel 을 받도록 한다.
+
+# ===== 웹 서버 =====
+fastapi>=0.115
+uvicorn[standard]>=0.34
+
+# ===== HTTP 클라이언트 (토스 API 호출) =====
+httpx>=0.28
+
+# ===== 설정 / 환경변수 =====
+pydantic>=2.10
+pydantic-settings>=2.7
+python-dotenv>=1.0
+
+# ===== 데이터베이스 (PostgreSQL, async) =====
+sqlalchemy>=2.0
+psycopg[binary]>=3.2.10
+alembic>=1.14
+
+# ===== 자동매매 스케줄러 =====
+apscheduler>=3.11
+
+# ===== 로깅 =====
+structlog>=24.4

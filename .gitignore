@@ -1,0 +1,32 @@
+# ===== 비밀 정보 (절대 커밋 금지) =====
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+
+# ===== Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+venv/
+env/
+.venv/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+
+# ===== 데이터/로그 =====
+*.log
+logs/
+data/
+*.sqlite
+*.db
+
+# ===== IDE =====
+.vscode/
+.idea/
+*.swp
+.DS_Store
